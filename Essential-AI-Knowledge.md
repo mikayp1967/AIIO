@@ -95,8 +95,10 @@ Inference focuses on:
 
 Differentiate the concepts of AI, machine learning, and deep learning.
 
+```text
 ML: "Here are the important characteristics of the data. Learn from them."
 DL: "Here is the raw data. Figure out the important characteristics yourself."
+```
 
 - DL uses neural networks
 - DL typically needs much more data
@@ -158,4 +160,140 @@ DL: "Here is the raw data. Figure out the important characteristics yourself."
 
 - **DRIVE** - Autonomous vehicle platform
   - Use case: Self-driving and advanced driver-assistance systems (ADAS).
+
+
+## AI Development and Deployment Lifecycle
+
+### Data Preparation
+
+- Collect, clean and prepare data for training.
+- Goal: Ensure good-quality input data.
+
+### Model Development
+
+- Build and train machine learning or deep learning models.
+- Typical tools:
+  - PyTorch
+  - TensorFlow
+  - NeMo
+
+### Model Optimisation
+
+- Improve performance and efficiency before deployment.
+- Typical tools:
+  - TensorRT
+
+### Deployment
+
+- Make the trained model available to users or applications.
+- Typical tools:
+  - NVIDIA NIM
+  - NVIDIA AI Enterprise
+
+### Inference
+
+- Run the deployed model to generate predictions or responses.
+- Focus on:
+  - Low latency
+  - High throughput
+  - Reliability
+
+### Monitoring and Management
+
+- Track performance, utilisation and model behaviour.
+- Retrain or update models when needed.
+
+### AIIO Exam Perspective
+
+Think of the lifecycle as:
+
+```text
+Data
+  ↓
+Train
+  ↓
+Optimise
+  ↓
+Deploy
+  ↓
+Infer
+  ↓
+Monitor
+```
+
+And the NVIDIA products most commonly associated with each stage:
+
+```text
+Training    → PyTorch, TensorFlow, NeMo
+Optimising  → TensorRT
+Deploying   → NIM, AI Enterprise
+Running     → GPU + CUDA
+```
+
+### Exam Memory Aid
+
+> **Build → Train → Optimise → Deploy → Infer → Monitor**
+
+
+## CPU vs GPU Architecture
+ 
+### CPU (Central Processing Unit)
+ 
+- Designed for general-purpose computing.
+- Has a small number of powerful cores.
+- Optimised for sequential tasks and complex decision-making.
+- Large cache memory to reduce latency.
+- Excels at running operating systems, applications and control logic.
+ 
+### GPU (Graphics Processing Unit)
+ 
+- Designed for parallel computing.
+- Has thousands of smaller cores.
+- Optimised for performing many similar calculations simultaneously.
+- Higher throughput than CPUs.
+- Excels at AI, deep learning, graphics and scientific computing.
+ 
+## Key Differences
+ 
+| CPU | GPU |
+|------|------|
+| Few powerful cores | Many smaller cores |
+| Optimised for low latency | Optimised for high throughput |
+| Best for sequential work | Best for parallel work |
+| Complex control logic | Massive parallel computation |
+| Runs OS and applications | Accelerates AI and data processing |
+ 
+## AIIO Exam Perspective
+ 
+Remember:
+ 
+```text
+CPU = Few powerful workers
+GPU = Thousands of smaller workers
+```
+ 
+Or:
+ 
+```text
+CPU → Serial processing
+GPU → Parallel processing
+```
+ 
+### Why GPUs are used for AI
+ 
+AI workloads involve massive matrix and tensor calculations that can be performed in parallel.
+ 
+A GPU can execute thousands of these operations simultaneously, making training and inference much faster than on a CPU.
+ 
+### Exam Memory Aid
+ 
+```text
+CPU = General-purpose processor
+ 
+GPU = Parallel processor for AI acceleration
+```
+
+
+
+
 
