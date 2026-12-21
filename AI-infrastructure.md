@@ -137,6 +137,12 @@ Scale Out = More Servers
 - **NVLink**
   - High-speed GPU-to-GPU communication within a server.
 
+- **Networking Summary** 
+  - **NVLink 5:** High-speed GPU-to-GPU communication within a DGX GB200 rack.
+  - **Compute Fabric:** Connects GPUs and compute nodes across racks using InfiniBand, supporting distributed AI training.
+  - **In-Band:** Supports user access, cluster management services, software provisioning, NFS storage and external connectivity.
+  - **Out-of-Band (OOB):** Provides dedicated, isolated access to hardware management interfaces, switches, servers and power infrastructure.
+
 ### AIIO Exam Perspective
 
 ```text
